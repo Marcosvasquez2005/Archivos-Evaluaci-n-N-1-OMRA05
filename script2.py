@@ -1,0 +1,10 @@
+nombre = input("Ingrese su nombre: ")
+apellido = input("Ingrese su apellido: ")
+seccion = input("Ingrese su sección: ")
+sede = input("Ingrese su sede: ")
+
+print("\n --- Ingrese los Datos ---")
+print("nombre:", nombre)
+print("apellido:", apellido)
+print("sección:", seccion)
+print("sede:", sede)
